@@ -47,9 +47,3 @@ python analyze.py
 ```
 
 The script writes tables to `results/`, charts to `charts/` and scored customers to `dashboard/customers_scored.csv`, ready for Power BI or Tableau.
-
-## Credits
-
-Data: public "Bank Customer Churn" dataset (also shared as `Churn_Modelling.csv`), listed as public domain by [Maven Analytics](https://mavenanalytics.io/data-playground/bank-customer-churn). Surnames were removed.
-
-Code and write-up developed with AI assistance (Claude).
