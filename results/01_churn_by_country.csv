@@ -1,0 +1,5 @@
+country,customers,churned,churn_pct,gap_to_overall_pts
+Germany,2509,814,32.4,12.1
+All,10000,2037,20.4,0.0
+Spain,2477,413,16.7,-3.7
+France,5014,810,16.2,-4.2

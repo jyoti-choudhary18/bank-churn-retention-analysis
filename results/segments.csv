@@ -1,0 +1,5 @@
+segment,customers,avg_age,avg_balance,avg_products,active_pct,churn_pct
+Older customers,1118,59.8,74632.1,1.4,83.6,36.0
+Inactive high-balance,3254,37.5,105988.9,1.3,0.0,28.7
+Active high-balance,2877,35.3,107894.4,1.3,100.0,12.9
+"Low balance, multi-product",2751,35.9,9494.8,2.1,48.7,11.9

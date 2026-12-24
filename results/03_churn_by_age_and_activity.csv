@@ -1,0 +1,5 @@
+age_band,customers,active_churn_pct,inactive_churn_pct
+18-29,1641,5.4,9.8
+30-44,6019,10.7,18.1
+45-60,1876,34.2,65.7
+61+,464,11.2,82.0

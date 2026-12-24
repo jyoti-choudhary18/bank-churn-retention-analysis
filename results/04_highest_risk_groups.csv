@@ -1,0 +1,11 @@
+risk_rank,age_band,activity,products,customers,churn_pct,share_of_all_churn_pct
+1,45-60,inactive,3+,70,100.0,3.4
+2,45-60,active,3+,53,98.1,2.6
+3,30-44,inactive,3+,89,84.3,3.7
+4,61+,inactive,1,56,83.9,2.3
+5,30-44,active,3+,68,75.0,2.5
+6,45-60,inactive,1,602,74.4,22.0
+7,45-60,active,1,523,41.9,10.8
+8,45-60,inactive,2,241,34.0,4.0
+9,30-44,inactive,1,1505,24.9,18.4
+10,18-29,inactive,1,358,15.1,2.7

@@ -1,0 +1,12 @@
+feature,importance
+age,0.312
+products,0.191
+balance,0.134
+estimated_salary,0.094
+credit_score,0.093
+tenure,0.054
+is_active,0.05
+country_Germany,0.04
+country_France,0.013
+has_card,0.011
+country_Spain,0.01

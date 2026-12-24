@@ -1,0 +1,4 @@
+risk_band,customers,actual_churn_pct
+Low,5380,5.1
+Medium,2053,17.2
+High,2567,55.0
